@@ -1,0 +1,7 @@
+# This PPA source package carries the upstream v2.0 Linux release binaries so
+# Launchpad can publish the exact released CLI without network-dependent Gradle
+# and Kotlin/Native resolution during the PPA build.
+bbl source: source-is-missing [assets/amd64/usr/bin/bbl]
+bbl source: source-is-missing [assets/amd64/usr/lib/bbl/bin/bbl-search-common]
+bbl source: source-is-missing [assets/arm64/usr/bin/bbl]
+bbl source: source-is-missing [assets/arm64/usr/lib/bbl/bin/bbl-search-common]

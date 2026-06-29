@@ -1,0 +1,40 @@
+# Prebuilt payloads copied from the upstream bbl release/build outputs.
+assets/
+bbl-*/assets/
+
+# Debian source and binary package artifacts.
+*.orig.tar.*
+*.debian.tar.*
+*.dsc
+*.changes
+*.buildinfo
+*.upload
+*.deb
+*.ddeb
+
+# Debhelper/generated package build state.
+bbl-*/debian/.debhelper/
+bbl-*/debian/debhelper-build-stamp
+bbl-*/debian/files
+bbl-*/debian/*.substvars
+bbl-*/debian/bbl/
+bbl-*/debian/tmp/
+
+# Launchpad OAuth/cache data created while administering the PPA.
+.launchpadlib-auth/
+.launchpadlib/
+
+# Local build/temp/cache/editor files.
+build/
+dist/
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/

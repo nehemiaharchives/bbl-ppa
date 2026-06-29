@@ -1,0 +1,22 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+
+override_dh_auto_install:
+	mkdir -p debian/bbl
+	test -d "assets/$(DEB_HOST_ARCH)/usr"
+	cp -a "assets/$(DEB_HOST_ARCH)/usr" debian/bbl/
+	chmod 0755 debian/bbl/usr/bin/bbl debian/bbl/usr/lib/bbl/bin/bbl-search-common
+	chmod 0644 debian/bbl/usr/lib/bbl/packs/webus.zip
+	chmod 0644 debian/bbl/usr/share/bash-completion/completions/bbl
+	chmod 0644 debian/bbl/usr/share/fish/vendor_completions.d/bbl.fish
+	chmod 0644 debian/bbl/usr/share/zsh/vendor-completions/_bbl
+
+override_dh_strip_nondeterminism:
+
+override_dh_dwz:
+
+override_dh_strip:

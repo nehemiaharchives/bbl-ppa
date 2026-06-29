@@ -1,0 +1,16 @@
+Source: bbl
+Section: utils
+Priority: optional
+Maintainer: Hokuto Joel Ide <nehemiaharchive@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/nehemiaharchives/bbl
+Rules-Requires-Root: no
+
+Package: bbl
+Architecture: amd64 arm64
+Depends: ${misc:Depends}, ${shlibs:Depends}, passwd
+Description: Read and search the Holy Bible in your terminal
+ bbl is a command line Bible reader and search tool. This package installs
+ the v2.0 Linux command line executable for amd64 and arm64, the common search
+ helper, the WEBUS Bible pack, and shell completions.

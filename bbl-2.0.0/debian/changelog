@@ -1,0 +1,11 @@
+bbl (2.0.0-1ppa2) noble; urgency=medium
+
+  * Re-upload after enabling arm64 builds for the PPA.
+
+ -- Hokuto Joel Ide <nehemiaharchive@gmail.com>  Mon, 29 Jun 2026 15:24:00 +0900
+
+bbl (2.0.0-1ppa1) noble; urgency=medium
+
+  * Package bbl v2.0 for the nehemiaharchives/bbl PPA.
+
+ -- Hokuto Joel Ide <nehemiaharchive@gmail.com>  Mon, 29 Jun 2026 15:20:00 +0900

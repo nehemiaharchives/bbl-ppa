@@ -1,0 +1,19 @@
+# This PPA package intentionally installs the upstream v2.0 Kotlin/Native
+# release binaries byte-for-byte instead of rebuilding them on Launchpad.
+bbl: embedded-library curl [usr/bin/bbl]
+bbl: embedded-library curl [usr/lib/bbl/bin/bbl-search-common]
+bbl: hardening-no-pie [usr/bin/bbl]
+bbl: hardening-no-pie [usr/lib/bbl/bin/bbl-search-common]
+bbl: unstripped-binary-or-object [usr/bin/bbl]
+bbl: unstripped-binary-or-object [usr/lib/bbl/bin/bbl-search-common]
+
+# The zsh completion is sourced by zsh, not executed as a standalone script.
+bbl: bash-completion-with-hashbang /usr/bin/env bash [usr/share/bash-completion/completions/bbl:1]
+bbl: script-not-executable [usr/share/zsh/vendor-completions/_bbl]
+
+# The upstream v2.0 package has no manual page yet.
+bbl: no-manual-page [usr/bin/bbl]
+
+# The maintainer script mirrors the upstream v2.0 deb behavior and only
+# adjusts ownership inside the selected user's ~/.bbl directory.
+bbl: recursive-privilege-change "chown -R" [postinst:38]
